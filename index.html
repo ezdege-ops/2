@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="la">
+<head>
+  <meta charset="UTF-8">
+  <title></title>
+  <style>
+    body {
+      margin: 0;
+      padding: 40px;
+      background-color: #000;
+      color: #fff;
+      font-family: "Georgia", serif;
+      font-size: 1.1rem;
+      line-height: 1.6;
+      text-align: justify;
+    }
+    #reveal {
+      margin-top: 60px; /* espacio extra */
+      font-size: 1.4rem;
+      text-align: left;
+    }
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <p>
+Hoc nondum est finis. Ultra id quod putes de his communitatibus intellegere, itinera difficilia ac revelationes occultae te exspectant. Attendere debes mores, parva indicia et rationes quae innoxia videri possunt, nam malitia latet in iis quae alii negligunt. Communitates quae unitatem simulant, dissensiones, invidiam et cupiditates tegunt quae intus corrodunt. Solus is qui se formicam in hoc textu implicato agnoscit incipere potest arcana videre quae alii sine quaestione accipiunt. Ne properes ad iudicium: sapientia nascitur ex tempore, ex meditatione, ex profunda intellegentia quomodo corruptio et obscuritas etiam in rebus innocentissimis sese insinuent. Quisque gradus ad aliquam claritatem te ducit, sed adhuc multa desunt: probationes, quaestiones multae quae perceptionem tuam de vita sociali temptabunt atque constantiam tuam contra venenum ac simultatem in his coetibus residentem. Hic non est finis, sed via ante te extenditur, te invitans ad quaerendum, discendum et transcendendum, intellegens veram fortitudinem in integritate consistere etiam inter corruptionem quae in ipsa communitate habitat.
+  </p>
+
+  <div id="reveal">
+    <span id="symbol" class="hidden">Ф</span>
+    <span id="number" class="hidden"> 306</span>
+  </div>
+
+  <script>
+    setTimeout(() => {
+      document.getElementById("symbol").classList.remove("hidden");
+      setTimeout(() => {
+        document.getElementById("number").classList.remove("hidden");
+      }, 3000); // 3 segundos después del símbolo
+    }, 5000); // aparece el símbolo a los 5 segundos
+  </script>
+</body>
+</html>
+
